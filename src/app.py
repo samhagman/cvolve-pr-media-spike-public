@@ -1,2 +1,2 @@
 def greet(name: str) -> str:
-    return f"hello, {name}"
+    return f"hello, {name} :)"   # recommended-pattern demo
